@@ -1,14 +1,14 @@
 <a href="https://dev.kreaticainterior.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Ashwin A: web developer, Odoo developer, creative technologist and digital marketer from India" width="100%"></picture></a>
 
 <p align="center">
-<a href="https://dev.kreaticainterior.in/"><img src="https://img.shields.io/badge/Portfolio-E3342F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ashwinambar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://github.com/Ashwin-A21"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="mailto:ashwinambar2002@gmail.com"><img src="https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://dev.kreaticainterior.in/Ashwin_A.pdf"><img src="https://img.shields.io/badge/Resume-57534E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+<a href="https://dev.kreaticainterior.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-portfolio-dark.svg"><img src="assets/cards/btn-portfolio-light.svg" alt="Portfolio" width="150"></picture></a>
+<a href="https://www.linkedin.com/in/ashwinambar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-linkedin-dark.svg"><img src="assets/cards/btn-linkedin-light.svg" alt="LinkedIn" width="150"></picture></a>
+<a href="https://github.com/Ashwin-A21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-github-dark.svg"><img src="assets/cards/btn-github-light.svg" alt="GitHub" width="150"></picture></a>
+<a href="mailto:ashwinambar2002@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-email-dark.svg"><img src="assets/cards/btn-email-light.svg" alt="Email" width="150"></picture></a>
+<a href="https://dev.kreaticainterior.in/Ashwin_A.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-resume-dark.svg"><img src="assets/cards/btn-resume-light.svg" alt="Resume" width="150"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="726+ Odoo customizations, 25+ clients, 2 years of experience, 6 live sites" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="726+ Odoo customizations, 180+ Odoo modules, 25+ clients, 2 years of experience, 6 live sites" width="100%"></picture>
 
 ### Hi, I'm Ashwin 👋
 
@@ -16,66 +16,24 @@ I'm a **web developer, Odoo developer and creative technologist** building produ
 
 Right now I'm a **Web Developer & Marketing professional at Purple Splash Materials (Brizzio), Mangaluru**, a partner of ShankaraBuildPro in Bangalore, where I'm building **[Cromio.in](https://cromio.in/)**, an e-commerce platform for sanitaryware.
 
-<p>
-<img src="https://img.shields.io/badge/180%2B-Odoo%20Modules-714B67?style=for-the-badge" alt="180+ Odoo modules">
-<img src="https://img.shields.io/badge/E--Commerce-Development-00A3D9?style=for-the-badge" alt="E-commerce development">
-<img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge" alt="Automation with n8n">
-<img src="https://img.shields.io/badge/3D-Web%20Experiences-6E57E0?style=for-the-badge" alt="3D web experiences">
-</p>
-
 <a href="https://dev.kreaticainterior.in/#drive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/drive-dark.svg"><img src="assets/drive-light.svg" alt="Take my portfolio for a drive: open the portfolio" width="100%"></picture></a>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-do-dark.svg"><img src="assets/h-do-light.svg" alt="What I do" width="100%"></picture>
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top"><h3>🌐</h3><b>Web Development</b><br><sub>Full-stack websites, e-commerce platforms, APIs and business apps.</sub></td>
-<td width="25%" align="center" valign="top"><h3>⚙️</h3><b>Odoo ERP</b><br><sub>Custom modules, workflows, reports, integrations and automation.</sub></td>
-<td width="25%" align="center" valign="top"><h3>🛒</h3><b>E-Commerce</b><br><sub>Product platforms, catalogues, admin systems and online shopping.</sub></td>
-<td width="25%" align="center" valign="top"><h3>📈</h3><b>Marketing</b><br><sub>Digital presence, product presentation, SEO and brand growth.</sub></td>
-</tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/do-dark.svg"><img src="assets/do-light.svg" alt="Web development: full-stack websites, e-commerce platforms, APIs and business apps. Odoo ERP: custom modules, workflows, reports, integrations and automation. E-commerce: product platforms, catalogues, admin systems and online shopping. Marketing: digital presence, product presentation, SEO and brand growth." width="100%"></picture>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work-light.svg" alt="Selected work" width="100%"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://cromio.in/"><img src="assets/work/cromio.jpg" alt="Cromio.in website" width="100%"></a>
-<h3><a href="https://cromio.in/">Cromio.in ↗</a></h3>
-<p>E-commerce platform for premium sanitaryware.</p>
-<p><sub>Catalogue · product management · shopping cart · checkout · orders · admin · SEO and performance</sub></p>
-<p><code>JavaScript · Node.js · REST API</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://kreaticainterior.in/"><img src="assets/work/kreatica.jpg" alt="Kreatica Interiors website" width="100%"></a>
-<h3><a href="https://kreaticainterior.in/">Kreatica Interiors ↗</a></h3>
-<p>3D interior design platform for a Mangalore studio.</p>
-<p><sub>3D room visualization · interactive environments · gallery · authentication · admin dashboard</sub></p>
-<p><code>Three.js · Vite · Node.js</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://mediwerk.in/"><img src="assets/work/mediwerk.jpg" alt="Mediwerk website" width="100%"></a>
-<h3><a href="https://mediwerk.in/">Mediwerk ↗</a></h3>
-<p>Product catalogue for a hospital furniture brand.</p>
-<p><sub>Electric hospital beds · overbed tables · bedside cabinets · medical equipment</sub></p>
-<p><code>Catalogue · Healthcare</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://cruxiatech.vercel.app/"><img src="assets/work/cruxia.jpg" alt="Cruxia website" width="100%"></a>
-<h3><a href="https://cruxiatech.vercel.app/">Cruxia ↗</a></h3>
-<p>A website studio for new brands.</p>
-<p><sub>Custom websites · stores · portfolios · catalogues · free demo first</sub></p>
-<p><code>Web studio</code></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://cromio.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cromio-dark.svg"><img src="assets/cards/cromio-light.svg" alt="Cromio.in: E-commerce platform for premium designer sanitaryware, delivered across India. Catalogue · cart · checkout · orders · admin · SEO and performance. JavaScript · Node.js · REST API" width="410"></picture></a>
+<a href="https://kreaticainterior.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kreatica-dark.svg"><img src="assets/cards/kreatica-light.svg" alt="Kreatica Interiors: 3D interior design platform for a Mangalore design studio. 3D rooms · interactive environments · gallery · login · admin dashboard. Three.js · Vite · Node.js" width="410"></picture></a>
+<a href="https://mediwerk.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mediwerk-dark.svg"><img src="assets/cards/mediwerk-light.svg" alt="Mediwerk: Product catalogue for a hospital furniture brand. Electric beds · overbed tables · bedside cabinets · medical equipment. Catalogue · Healthcare" width="410"></picture></a>
+<a href="https://cruxiatech.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cruxia-dark.svg"><img src="assets/cards/cruxia-light.svg" alt="Cruxia: A website studio for new brands, with a free demo before any commitment. Custom websites · stores · portfolios · catalogues. Web studio" width="410"></picture></a>
+</p>
 
 <details>
 <summary><b>🛒 Inside Cromio.in</b>: products and development focus</summary>
@@ -83,7 +41,7 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 
 **Product categories:** shower panels · toilets and commodes · basins · mirrors · vanity cabinets · faucets · waste couplings · other sanitaryware
 
-**Working on:** product catalogue · product variations · shopping cart · checkout · order management · admin · product media · responsive UI · SEO · performance · deployment
+**Working on:** product catalogue · product management · product variations · shopping cart · checkout · order management · admin · product media · responsive UI · SEO · performance · deployment
 
 `Frontend → Product experience → E-commerce → Backend & APIs → Database → Order management → Business automation`
 
@@ -93,78 +51,18 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg"><img src="assets/h-more-light.svg" alt="More builds" width="100%"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🌊 <a href="https://oceanzoneksa.com/">OceanZone KSA ↗</a></h3>
-<p>Live business website.</p>
-<p><sub>Deployed and in real use</sub></p>
-<p><code>Web · Live</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🎨 <a href="https://qdla.in/">Qdla ↗</a></h3>
-<p>Website for a Mangalore web and design startup.</p>
-<p><sub>Web design · development · photography · branding · social media</sub></p>
-<p><code>UI/UX · Web</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🏭 Odoo ERP Systems</h3>
-<p>Production ERP and business automation.</p>
-<p><sub>Custom modules · accounting · inventory · reports · business workflows · API integrations</sub></p>
-<p><code>Odoo 17 · Python · PostgreSQL · JS</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🤖 Automation Platform</h3>
-<p>Odoo → n8n → WhatsApp, connecting business systems.</p>
-<p><sub>Automated notifications · business triggers · API workflows · AI integrations</sub></p>
-<p><code>n8n · REST API · Webhooks</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🖥️ Electron ERP</h3>
-<p>Cross-platform desktop business application.</p>
-<p><sub>Desktop UI · business workflows · local processing · API integration</sub></p>
-<p><code>Electron · Node.js · JavaScript</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🏢 Visitor Management</h3>
-<p>Digital visitor and attendance management.</p>
-<p><sub>Visitor registration · user management · attendance · admin dashboard</sub></p>
-<p><code>Web · Database · Auth</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🏥 Hospital Management System</h3>
-<p>Odoo-based ERP for hospital operations.</p>
-<p><sub>Patient records · appointments · billing</sub></p>
-<p><code>Odoo · Python</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>☕ AG Cafe &amp; Site Manager</h3>
-<p>Desktop cafeteria system plus an Electron app.</p>
-<p><sub>Cafe operations · site management</sub></p>
-<p><code>Django · Python · Electron.js</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚓ Future Marine Tech</h3>
-<p>Corporate website for marine technology services.</p>
-<p><sub>Responsive layout</sub></p>
-<p><code>Web</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🚗 <a href="https://dev.kreaticainterior.in/">This portfolio ↗</a></h3>
-<p>A page that falls into a 3D world you drive over.</p>
-<p><sub>Drive mode · Pokémon catching · 3D web experience</sub></p>
-<p><code>React · Three.js</code></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://oceanzoneksa.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/oceanzone-dark.svg"><img src="assets/cards/oceanzone-light.svg" alt="OceanZone KSA: Live business website. Deployed and in real use. Web · Live" width="410"></picture></a>
+<a href="https://qdla.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/qdla-dark.svg"><img src="assets/cards/qdla-light.svg" alt="Qdla: Website for a Mangalore web and design startup. Web design · development · photography · branding · social media. UI/UX · Web" width="410"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/odoo-dark.svg"><img src="assets/cards/odoo-light.svg" alt="Odoo ERP Systems: Production ERP and business automation. Custom modules · accounting · inventory · reports · business workflows · API integrations. Odoo 17 · Python · PostgreSQL · JS" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/automation-dark.svg"><img src="assets/cards/automation-light.svg" alt="Automation Platform: Odoo → n8n → WhatsApp, connecting business systems. Automated notifications · business triggers · API workflows · AI integrations. n8n · REST API · Webhooks" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/electron-dark.svg"><img src="assets/cards/electron-light.svg" alt="Electron ERP: Cross-platform desktop business application. Desktop UI · business workflows · local processing · API integration. Electron · Node.js · JavaScript" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/visitor-dark.svg"><img src="assets/cards/visitor-light.svg" alt="Visitor Management: Digital visitor and attendance management. Visitor registration · user management · attendance · admin dashboard. Web · Database · Auth" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hospital-dark.svg"><img src="assets/cards/hospital-light.svg" alt="Hospital Management System: Odoo-based ERP for hospital operations. Patient records · appointments · billing. Odoo · Python" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cafe-dark.svg"><img src="assets/cards/cafe-light.svg" alt="AG Cafe &amp; Site Manager: Desktop cafeteria system plus an Electron app. Cafe operations · site management. Django · Python · Electron.js" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/marine-dark.svg"><img src="assets/cards/marine-light.svg" alt="Future Marine Tech: Corporate website for marine technology services. Responsive layout. Web" width="410"></picture>
+<a href="https://dev.kreaticainterior.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-dark.svg"><img src="assets/cards/portfolio-light.svg" alt="This Portfolio: A page that falls into a 3D world you drive over. Drive mode · Pokémon catching · 3D web experience. React · Three.js" width="410"></picture></a>
+</p>
 
 <details>
 <summary><b>🔄 How my automations connect</b></summary>
@@ -186,12 +84,7 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-road-dark.svg"><img src="assets/h-road-light.svg" alt="The road so far" width="100%"></picture>
 
-| When | Where | What I did |
-| :-- | :-- | :-- |
-| **May 2026 – now** | **Purple Splash Materials (Brizzio)**, Mangaluru · Web Developer & Marketing | Business websites, Cromio.in, product UI/UX, SEO and digital marketing |
-| **2025** | **Aitsun Technology** · Concept Solutions (Oman) · Web Developer | ERP and web systems for international clients |
-| Startup | **Qdla** · Core member, UI/UX Engineer | Modern interfaces and premium digital experiences |
-| Startup | **Zekrom Technologies** · Odoo ERP Developer | Odoo modules and system architecture |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/road-dark.svg"><img src="assets/road-light.svg" alt="May 2026 to present: Web Developer and Marketing at Purple Splash Materials (Brizzio), Mangaluru. 2025: Aitsun Technology and Concept Solutions, web and Odoo developer. Startups: Qdla, core member and UI/UX engineer; Zekrom Technologies, Odoo ERP developer." width="100%"></picture>
 
 <details>
 <summary><b>💼 Full details of each role</b></summary>
@@ -211,11 +104,11 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 - Production Odoo development and custom ERP workflows
 - Accounting and financial reports, payroll, attendance, Gantt charts, CSV converter
 - API integrations, business automation and performance optimization
-- Full-stack web development, backend architecture and deployments
+- Full-stack web development, backend architecture and deployments for international clients
 
 **Qdla**
 - UI/UX design, responsive interfaces and frontend implementation
-- Motion design and interactive experiences, led the design system
+- Motion design and interactive, premium digital experiences; led the design system
 
 **Odoo ERP specialisation**
 - Custom modules, QWeb reports, JavaScript / Odoo frontend
@@ -224,29 +117,23 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 
 </details>
 
-🎓 **MCA**, St Agnes College (Autonomous), Mangaluru, 2023–2025 · **BCA**, Dr. P. Dayananda Pai GFGC, Mangalore, 2023 · **Full Stack Web Dev**, Udemy, 2024
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-edu-dark.svg"><img src="assets/h-edu-light.svg" alt="Education" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" alt="MCA, Master of Computer Applications, St Agnes College (Autonomous), Mangaluru, 2023 to 2025. BCA, Bachelor of Computer Applications, Dr. P. Dayananda Pai GFGC, Mangalore, 2023. Full Stack Web Development, Udemy certification, July 2024." width="100%"></picture>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="What I build with" width="100%"></picture>
 
-<table>
-<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,python,dart,java,cpp,cs,php" alt="html, css, js, python, dart, java, cpp, cs, php" height="42"></td></tr>
-<tr><td><b>Frameworks</b></td><td><img src="https://skillicons.dev/icons?i=react,nodejs,express,django,flutter,vite,tailwind,threejs,electron" alt="react, nodejs, express, django, flutter, vite, tailwind, threejs, electron" height="42"></td></tr>
-<tr><td><b>Data &amp; tools</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,git,github,docker,linux,figma" alt="mongodb, postgres, mysql, git, github, docker, linux, figma" height="42"></td></tr>
-<tr><td><b>Specialised</b></td><td>Odoo · QWeb · Three.js / WebGL · GSAP · n8n · Electron · REST APIs &amp; webhooks · WhatsApp API · SEO</td></tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="Languages: HTML, CSS, JavaScript, Python, Dart, Java, C++, C#, PHP. Frameworks: React, Node.js, Express, Django, Flutter, Vite, Tailwind, Three.js, Electron. Data and tools: MongoDB, PostgreSQL, MySQL, Git, GitHub, Docker, Linux, Figma. Specialised: Odoo, QWeb, WebGL, GSAP, n8n, REST APIs, webhooks, WhatsApp API, SEO." width="100%"></picture>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-next-dark.svg"><img src="assets/h-next-light.svg" alt="Exploring next" width="100%"></picture>
 
-- AI-powered business automation and agentic workflows
-- Advanced Odoo architecture and e-commerce architecture
-- Three.js / WebGL and modern frontend systems
-- Scalable SaaS platforms
-
-> **Build → Automate → Optimize → Scale.** Build with purpose, design with intent, automate everything possible, optimize what matters, ship production-ready software.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/exploring-dark.svg"><img src="assets/exploring-light.svg" alt="AI business automation and agentic workflows, advanced Odoo and e-commerce architecture, Three.js and WebGL, modern frontend systems, scalable SaaS platforms. Build, automate, optimize, scale." width="100%"></picture>
 
 <br>
 
@@ -260,14 +147,14 @@ Right now I'm a **Web Developer & Marketing professional at Purple Splash Materi
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashwin-A21/Ashwin-A21/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Ashwin-A21/Ashwin-A21/output/snake.svg" alt="Snake eating my contribution graph" width="100%"></picture>
 </p>
 
-### 🤝 Let's build something great together
+<h3 align="center">🤝 Let's build something great together</h3>
 
 <p align="center">
-<a href="https://dev.kreaticainterior.in/"><img src="https://img.shields.io/badge/Portfolio-E3342F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ashwinambar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://github.com/Ashwin-A21"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="mailto:ashwinambar2002@gmail.com"><img src="https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://dev.kreaticainterior.in/Ashwin_A.pdf"><img src="https://img.shields.io/badge/Resume-57534E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+<a href="https://dev.kreaticainterior.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-portfolio-dark.svg"><img src="assets/cards/btn-portfolio-light.svg" alt="Portfolio" width="150"></picture></a>
+<a href="https://www.linkedin.com/in/ashwinambar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-linkedin-dark.svg"><img src="assets/cards/btn-linkedin-light.svg" alt="LinkedIn" width="150"></picture></a>
+<a href="https://github.com/Ashwin-A21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-github-dark.svg"><img src="assets/cards/btn-github-light.svg" alt="GitHub" width="150"></picture></a>
+<a href="mailto:ashwinambar2002@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-email-dark.svg"><img src="assets/cards/btn-email-light.svg" alt="Email" width="150"></picture></a>
+<a href="https://dev.kreaticainterior.in/Ashwin_A.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/btn-resume-dark.svg"><img src="assets/cards/btn-resume-light.svg" alt="Resume" width="150"></picture></a>
 </p>
 
 <p align="center">
