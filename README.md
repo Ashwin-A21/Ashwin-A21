@@ -16,7 +16,7 @@ I'm a **web developer, Odoo developer and creative technologist** building produ
 
 Right now I'm a **Web Developer & Marketing professional at Purple Splash Materials (Brizzio), Mangaluru**, a partner of ShankaraBuildPro in Bangalore, where I'm building **[Cromio.in](https://cromio.in/)**, an e-commerce platform for sanitaryware.
 
-<a href="https://dev.kreaticainterior.in/#drive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/drive-dark.svg"><img src="assets/drive-light.svg" alt="Take my portfolio for a drive: open the portfolio" width="100%"></picture></a>
+<a href="https://dev.kreaticainterior.in/drive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/drive-dark.svg"><img src="assets/drive-light.svg" alt="Take my portfolio for a drive: start driving" width="100%"></picture></a>
 
 <br>
 
